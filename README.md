@@ -1,6 +1,6 @@
 
 # BookScraper
-
+![BookScraper — Ch3vy](./cover.png)
 ### Ch3vy | Data Automation
 
 Automated web scraping and data processing tool built with Python.
