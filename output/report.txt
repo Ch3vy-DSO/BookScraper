@@ -1,0 +1,4 @@
+Requested: 1000
+Collected: 1000
+Pages visited: 50
+Errors: 0
